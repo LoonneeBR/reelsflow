@@ -1,0 +1,25 @@
+# Dependências e saídas de render (geradas em cada projeto de vídeo)
+node_modules/
+out/
+entrega/
+
+# Arquivos gerados a partir do CLAUDE.md / da narração
+src/brand.json
+public/*.mp3
+public/*.wav
+
+# Log de troubleshooting é pessoal: cada pessoa gera o seu (o repositório leva só memory/ERRORS.template.md)
+memory/ERRORS.md
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+
+# Segredos (nunca versionar)
+.env
+.env.*
+
+# Anotações pessoais de avaliação (ficam só na máquina de quem criou)
+docs/AVALIACAO-MOTOR.md

@@ -1,0 +1,21 @@
+{
+  "name": "reelsflow-video",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "brand": "node scripts/apply-brand.mjs CLAUDE.md src/brand.json",
+    "pauses": "node scripts/detect-pauses.mjs",
+    "music": "node scripts/make-music.mjs",
+    "studio": "node scripts/render.mjs studio",
+    "still": "node scripts/render.mjs still",
+    "qa": "node scripts/stills.mjs",
+    "render": "node scripts/render.mjs render out/video.mp4 --crf=18"
+  },
+  "dependencies": {
+    "@remotion/cli": "latest",
+    "react": "18",
+    "react-dom": "18",
+    "remotion": "latest"
+  }
+}
